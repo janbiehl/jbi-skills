@@ -124,6 +124,9 @@ failure. The token cost of duplication is zero — bodies load only when invoked
 .claude-plugin/
   plugin.json         # this repository as a plugin — skills/ is its skill root
   marketplace.json    # this repository as a marketplace, listing that plugin
+agents/
+  <agent-name>.md     # plugin-level agents — installed by the plugin only, so
+                      # no skill may depend on one (§2.5)
 skills/
   <skill-name>/
     SKILL.md          # required — the only file always loaded when triggered

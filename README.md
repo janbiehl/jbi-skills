@@ -24,6 +24,17 @@ frontmatter, and how workflow skills drive subagents. Read it before adding one.
 | [`roundtable`](skills/roundtable/SKILL.md) | Puts a topic in front of a panel of subagents — UX, architect, domain expert, customer — over rounds in which each answers the others, then maps which aspect belongs to which perspective. |
 | [`write-article`](skills/write-article/SKILL.md) | Interviews you with fixed questions and follow-ups, fixes length and scope in a signed-off briefing, then writes the technical article and measures it against the budget. |
 
+## Agents
+
+| Agent | What it does |
+| --- | --- |
+| [`code-reviewer`](agents/code-reviewer.md) | Reviews a change with a fresh context and no write tools, and returns findings — file, line, and a concrete failure scenario — for the caller to check and act on. |
+
+Agents come with the plugin only, namespaced like the skills:
+`jbi:code-reviewer`. The link scripts cover skills, not agents; to use one
+without the plugin, copy its file into `~/.claude/agents/`. No skill in this
+repository depends on an agent from here — see [SKILLS.md](SKILLS.md) §2.
+
 ## Install
 
 Two ways in, and they can coexist. Install the **plugin** to use the skills on a
